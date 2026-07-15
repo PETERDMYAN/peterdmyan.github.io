@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dongming YAN — Apps</title>
+<meta name="description" content="Apps by Dongming YAN">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafafa;
+    --fg: #1d1d1f;
+    --muted: #6e6e73;
+    --card: #ffffff;
+    --border: #e5e5ea;
+    --accent: #7c5cff;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121214;
+      --fg: #f5f5f7;
+      --muted: #98989d;
+      --card: #1c1c1f;
+      --border: #2c2c30;
+      --accent: #9b82ff;
+    }
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    line-height: 1.6;
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+  }
+  main {
+    width: min(640px, 92vw);
+    margin: 0 auto;
+    padding: 10vh 0 6vh;
+    flex: 1;
+  }
+  h1 { font-size: 1.7rem; letter-spacing: -0.02em; }
+  .sub { color: var(--muted); margin: 0.3rem 0 2.2rem; }
+  .app {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 1.1rem 1.25rem;
+    text-decoration: none;
+    color: inherit;
+    transition: transform 0.15s ease;
+  }
+  .app:hover { transform: translateY(-2px); }
+  .icon {
+    width: 56px; height: 56px;
+    border-radius: 13px;
+    background: linear-gradient(135deg, #8e6bff, #b388ff);
+    display: grid;
+    place-items: center;
+    font-size: 1.6rem;
+    flex: none;
+  }
+  .app h2 { font-size: 1.05rem; }
+  .app p { color: var(--muted); font-size: 0.9rem; }
+  .store { margin-left: auto; color: var(--accent); font-size: 0.85rem; white-space: nowrap; flex: none; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.8rem;
+    padding: 1.5rem 0 2rem;
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dongming YAN</h1>
+  <p class="sub">Small, honest apps.</p>
+  <a class="app" href="https://apps.apple.com/app/id6785531973">
+    <span class="icon">💰</span>
+    <span>
+      <h2>Grind Meter · 牛马进度条</h2>
+      <p>Watch your work hours turn into money — a real-time income ticker.</p>
+    </span>
+    <span class="store">App Store ↗</span>
+  </a>
+</main>
+<footer>© 2026 Dongming YAN</footer>
+</body>
+</html>
