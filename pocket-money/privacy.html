@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaden's Pocket Money — Privacy Policy</title>
+<meta name="description" content="Privacy policy for Jaden's Pocket Money.">
+<style>
+  :root { --ink: #0c0120; --violet: #771fff; --text2: #554d6b; --line: #ebe5f5; --mist: #f7f3ff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         line-height: 1.6; color: var(--ink); background: #fff; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 1.8rem; margin: 0 0 4px; letter-spacing: -0.02em; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+  a { color: var(--violet); }
+  .muted { color: var(--text2); font-size: .9rem; }
+  .short { background: var(--mist); border-radius: 14px; padding: 12px 16px; }
+  li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Privacy Policy — Jaden's Pocket Money</h1>
+  <p class="muted">Last updated: December 10, 2026</p>
+
+  <p class="short"><strong>The short version:</strong> Jaden's Pocket Money is a private family app. It shows the
+  family's savings records, which are kept on the family's own server. There are no ads, no analytics, no
+  tracking and no third-party SDKs. Nothing is sold or shared. The demo mode uses sample data and sends
+  nothing anywhere.</p>
+
+  <h2>1. Who we are</h2>
+  <p>Jaden's Pocket Money ("the app", "we") is made by Dongming Yan for his family. The parent keeps the real
+  money at home; the app helps the family keep track of it and learn how saving and interest work. The app
+  doesn't hold or move money, take payments or link to any bank account.</p>
+
+  <h2>2. Data the app handles</h2>
+  <p>When the family's passcode is used to unlock the app, it talks over an encrypted (HTTPS) connection to the
+  family's private server, hosted on Amazon Web Services in Singapore and run by the parent. That server keeps:</p>
+  <ul>
+    <li><strong>Savings records:</strong> the balance, the interest rate, interest paid, money added or taken
+    out, and requests to add or take out money (amount, a short note, and the parent's answer and message).</li>
+    <li><strong>Profile:</strong> a nickname, an avatar emoji and an optional savings goal (a name and an amount).</li>
+    <li><strong>Passcode:</strong> stored only as a salted hash, never as typed. It is checked when unlocking the
+    app on a phone and when asking to take money out. Too many wrong tries pause unlocking for 15 minutes.</li>
+    <li><strong>Sign-in tokens:</strong> a random token per phone so the app stays unlocked on that phone.</li>
+  </ul>
+  <p>We use this data only to run the app for the family. Only the family can see it.</p>
+
+  <h2>3. Data on your phone</h2>
+  <p>The app keeps its sign-in token in the iOS Keychain and remembers whether you chose to hide the balance.
+  Locking the app in <em>Me → Lock</em> removes the token from the phone.</p>
+
+  <h2>4. Demo mode</h2>
+  <p>"Try the demo" opens the app with built-in sample money. Demo data lives only in the app's memory while it
+  is open. It is never sent anywhere and disappears when you leave the demo.</p>
+
+  <h2>5. What we don't do</h2>
+  <ul>
+    <li>No advertising, analytics, crash-reporting or tracking SDKs.</li>
+    <li>No tracking across other companies' apps or websites, and no advertising identifier.</li>
+    <li>We don't sell or share data. Amazon Web Services stores it for us as our hosting provider.</li>
+    <li>The app has no sign-up. People outside the family can only use the demo, which collects nothing.</li>
+  </ul>
+
+  <h2>6. Children</h2>
+  <p>The app is used by a child in our family together with their parent. The parent sets up the account,
+  approves every change and can see, correct or delete the data at any time.</p>
+
+  <h2>7. Keeping and deleting data</h2>
+  <p>Savings records are kept while the family uses the app. The parent can delete them at any time. To ask about
+  or delete your data, email us (below).</p>
+
+  <h2>8. Changes</h2>
+  <p>If this policy changes, we will update this page and the date at the top.</p>
+
+  <h2>9. Contact</h2>
+  <p>Email <a href="mailto:peter.yandongming@gmail.com">peter.yandongming@gmail.com</a>. Support page:
+  <a href="./">Jaden's Pocket Money — Support</a>.</p>
+</div>
+</body>
+</html>
