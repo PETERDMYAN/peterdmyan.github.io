@@ -157,7 +157,8 @@ footer a:hover{color:var(--violet)}
       <tr><th scope="row">Reports</th><td>Kept as a moderation record so we can keep the community safe, even after the accounts involved are deleted. This includes the report emails and their copy of the reported post or comment.</td></tr>
       <tr><th scope="row">Blocks other people placed on you</th><td>Kept after you delete your account, so deleting and re-creating an account can't undo a block. Blocks you placed are deleted with your account.</td></tr>
       <tr><th scope="row">Sign-out marker after deletion</th><td>A marker with your account identifier is kept for one year after you delete your account, so old sign-ins can't be reused. Then it is deleted automatically.</td></tr>
-      <tr><th scope="row">Banned accounts</th><td>If we ban an account for breaking our Terms, we keep its account identifier so it can't sign up again.</td></tr>
+      <tr><th scope="row">Banned accounts</th><td>If we ban an account for breaking our Terms, we keep a one-way hash of its Apple account identifier (not the identifier itself) so it can't sign up again.</td></tr>
+      <tr><th scope="row">Anti-spam records</th><td>A note that you declined someone's friend request (7 days, so they can't keep re-sending it), the time a friend-request notification was last sent (1 day), and counters that limit how fast comments, reactions, friend requests and reports can be sent (about a day). Deleted automatically, or with your account.</td></tr>
       <tr><th scope="row">Emails you send us</th><td>Kept in our inbox for as long as we need them to help you.</td></tr>
       <tr><th scope="row">Backups</th><td>Our database keeps recovery backups for up to 35 days, so deleted data is gone from them within 35 days.</td></tr>
     </table>
@@ -168,7 +169,7 @@ footer a:hover{color:var(--violet)}
     <ul>
       <li>Edit or delete any log in <span class="path">History</span>. Deleting a log also deletes its photo, reactions and comments.</li>
       <li>Turn sharing off for any log, remove friends, and block or unblock people (<span class="path">Me → Blocked people</span>).</li>
-      <li>Add or change your name, photo and handle in <span class="path">Me</span>.</li>
+      <li>Add, change or remove your name and photo, and change your handle, in <span class="path">Me</span>.</li>
       <li>Turn the daily reminder and friend notifications on or off in <span class="path">Me</span> or in the iPhone Settings app.</li>
     </ul>
     <p><strong>Delete your account in the app:</strong> <span class="path">Me → Delete account</span>. Deletion is immediate and permanent. It deletes your profile, handle, list of hard things, logs and photos, your friend connections (on both sides), the blocks you placed, devices and activity, the reactions and comments you made on other people's posts, and everything on your own posts. We also revoke the app's Sign in with Apple access, and every device that was signed in to your account is signed out. What stays is listed in <a href="#keep">section 5</a>: reports, blocks other people placed on you, a sign-out marker with your account identifier for one year, any emails you sent us, and backups for up to 35 days.</p>
