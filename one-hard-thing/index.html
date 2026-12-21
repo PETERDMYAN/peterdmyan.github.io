@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One Hard Thing — Support</title>
+<meta name="description" content="Help and answers for One Hard Thing: log the one hard thing you do each day, keep your streak, and push each other with friends.">
+<meta name="theme-color" content="#F7F3FF">
+<meta name="color-scheme" content="light">
+<meta name="apple-itunes-app" content="app-id=6847430257">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+:root{--ink:#0C0120;--violet:#771FFF;--deep:#4C00C2;--lilac:#EFE6FF;--mist:#F7F3FF;--text2:#554D6B;--text3:#736C87;--line:#EBE5F5}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--mist);color:var(--text2);font:17px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--violet);text-underline-offset:2px}
+a:focus-visible,summary:focus-visible{outline:3px solid rgba(119,31,255,.45);outline-offset:3px;border-radius:8px}
+strong{color:var(--ink);font-weight:600}
+.top{position:sticky;top:0;z-index:5;background:rgba(247,243,255,.88);-webkit-backdrop-filter:saturate(180%) blur(16px);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.top-in{max-width:760px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);font-weight:700;font-size:17px;letter-spacing:-.01em;text-decoration:none;white-space:nowrap}
+.brand img{width:30px;height:30px;border-radius:7px;box-shadow:0 2px 6px rgba(76,0,194,.25)}
+nav{display:flex;gap:2px}
+nav a{color:var(--text2);text-decoration:none;font-size:15px;font-weight:600;padding:6px 10px;border-radius:999px}
+nav a:hover{color:var(--violet)}
+nav a[aria-current=page]{background:var(--lilac);color:var(--violet)}
+main{max-width:760px;margin:0 auto;padding:24px 20px 40px}
+.hero{position:relative;overflow:hidden;color:#fff;border-radius:28px;padding:32px 24px 30px;background:linear-gradient(135deg,#4C00C2 0%,#771FFF 52%,#E0558C 100%);box-shadow:0 18px 40px rgba(76,0,194,.22)}
+.hero::after{content:"";position:absolute;right:-120px;top:-140px;width:320px;height:320px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,255,255,.22),rgba(255,255,255,0))}
+.hero img{position:relative;width:64px;height:64px;border-radius:15px;box-shadow:0 8px 22px rgba(12,1,32,.28),0 0 0 1px rgba(255,255,255,.25)}
+.hero h1{position:relative;margin:18px 0 10px;color:#fff;font-size:clamp(30px,8.4vw,50px);line-height:1.04;letter-spacing:-.03em;font-weight:800;text-wrap:balance}
+.hero p{position:relative;margin:0;max-width:33em;color:rgba(255,255,255,.9)}
+.chips{position:relative;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding:0;list-style:none}
+.chips li{font-size:14px;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.22)}
+h2{margin:36px 0 12px;color:var(--ink);font-size:22px;line-height:1.25;letter-spacing:-.015em}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 6px 14px rgba(119,31,255,.06)}
+.card p{margin:0 0 14px}
+.contact{margin-top:16px;display:flex;flex-direction:column;gap:4px}
+.contact h2{margin:0 0 6px;font-size:20px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:16px;background:linear-gradient(135deg,#771FFF,#4C00C2);color:#fff;font-weight:600;text-decoration:none;align-self:flex-start;box-shadow:0 8px 18px rgba(119,31,255,.25)}
+.button:hover{filter:brightness(1.06)}
+.small{font-size:15px;color:var(--text3)}
+details{background:#fff;border:1px solid var(--line);border-radius:16px;margin:10px 0;padding:0 18px;box-shadow:0 4px 10px rgba(119,31,255,.04)}
+summary{cursor:pointer;list-style:none;position:relative;padding:15px 30px 15px 0;color:var(--ink);font-weight:600;line-height:1.4}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";position:absolute;right:4px;top:50%;width:8px;height:8px;border-right:2px solid var(--violet);border-bottom:2px solid var(--violet);transform:translateY(-70%) rotate(45deg);transition:transform .2s ease}
+details[open] summary::after{transform:translateY(-25%) rotate(-135deg)}
+.answer{padding:0 0 16px}
+.answer p{margin:0 0 10px}
+.answer p:last-child,.answer ul:last-child{margin-bottom:0}
+.answer ul{margin:0 0 10px;padding-left:20px}
+.answer li{margin:4px 0}
+.path{white-space:nowrap;font-weight:600;color:var(--ink)}
+.note{margin-top:28px;background:var(--lilac);border-radius:20px;padding:18px 20px;color:var(--ink)}
+.note p{margin:0}
+footer{max-width:760px;margin:0 auto;padding:8px 20px 40px;font-size:14px;color:var(--text3)}
+footer .links{display:flex;flex-wrap:wrap;gap:6px 16px;margin-bottom:6px}
+footer a{color:var(--text2);font-weight:600;text-decoration:none}
+footer a:hover{color:var(--violet)}
+@media (min-width:640px){.hero{padding:44px 40px 40px}.hero img{width:76px;height:76px;border-radius:18px}.contact{flex-direction:row;align-items:center;justify-content:space-between;gap:20px}.contact .button{align-self:center;flex:none}}
+@media (max-width:440px){.nav-home{display:none}}
+@media (max-width:380px){nav a{padding:6px 7px;font-size:14px}.brand span{font-size:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="./"><img src="icon.png" alt="" width="30" height="30"><span>One Hard Thing</span></a>
+    <nav aria-label="Site">
+      <a class="nav-home" href="./" aria-current="page">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <img src="icon.png" alt="One Hard Thing app icon" width="76" height="76">
+    <h1>Do one hard thing.<br>Every day.</h1>
+    <p>Pick the one thing you'd rather skip, do it anyway, and log it in seconds. Keep your streak, notice how you feel afterwards, and push each other with friends.</p>
+    <ul class="chips" aria-label="At a glance">
+      <li>For iPhone</li>
+      <li>Free</li>
+      <li>Friends only</li>
+      <li>No ads or tracking</li>
+    </ul>
+  </section>
+
+  <section class="card contact" aria-labelledby="help">
+    <div>
+      <h2 id="help">Need a hand?</h2>
+      <p class="small">Email us and tell us your @handle and what happened. We read every message. Never send your Apple ID password.</p>
+    </div>
+    <a class="button" href="mailto:peter.yandongming@gmail.com?subject=One%20Hard%20Thing%20support">Email support</a>
+  </section>
+
+  <h2>Getting started</h2>
+
+  <details>
+    <summary>How does One Hard Thing work?</summary>
+    <div class="answer">
+      <p>Each day, do one thing you'd rather avoid: skip the short dramas, put the game down, run the extra mile, read ten more pages. Then open <span class="path">Today</span> and tap <strong>Log it</strong>. Choose your hard thing, add a note or a photo if you like, and answer one question: how do you feel now?</p>
+      <p>Not a to-do list. Just the one thing you'd rather skip, done anyway.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How is my streak counted?</summary>
+    <div class="answer">
+      <p>Your streak is the number of days in a row with at least one logged hard thing. Today isn't over yet, so if you logged yesterday but not yet today, your streak is still alive until the day ends.</p>
+      <p>Private logs count toward your streak too. Forgot to log? In the log editor you can pick an earlier date (never a future one).</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I change the list of hard things?</summary>
+    <div class="answer">
+      <p>Yes. Go to <span class="path">Me → My hard things</span> to reorder, hide or rename them, or add your own with any emoji. Past logs keep the name they had when you logged them.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do reminders work?</summary>
+    <div class="answer">
+      <p>Turn on a daily reminder in <span class="path">Me → Daily reminder</span> and choose the time. If you've already logged that day, you won't be reminded. Reminders are set up on your iPhone for the next 30 days and topped up whenever you open the app.</p>
+      <p>Friend notifications (friend requests, reactions and comments) are on once you allow notifications. Turn them off any time in <span class="path">Me → Friend notifications</span>, or manage all notifications in the iPhone Settings app.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Can I edit or delete a log?</summary>
+    <div class="answer">
+      <p>Yes. Open the log in <span class="path">History</span> and choose <strong>Edit</strong> or <strong>Delete</strong>. Deleting a log also deletes its photo and any reactions and comments on it.</p>
+    </div>
+  </details>
+
+  <h2>Friends and sharing</h2>
+
+  <details>
+    <summary>How do I add a friend?</summary>
+    <div class="answer">
+      <p>In <span class="path">Friends</span>, tap <strong>Add a friend</strong> (the person-with-a-plus button), type their exact @handle, tap <strong>Find</strong>, then tap <strong>Add friend</strong>. Once they accept, you'll see each other's shared hard things.</p>
+      <p>There are no public profiles and no searching by name. People can only find you with your exact handle, and a lookup shows just your name and photo so they know they've found the right person. To give someone your handle, use <strong>Share my handle</strong> on the same screen.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>What is @onehardthing?</summary>
+    <div class="answer">
+      <p>It's a demo account run by us, so you can try the social side of the app straight away. In <strong>Add a friend</strong>, tap <strong>Try adding @onehardthing</strong> (or look up <strong>@onehardthing</strong>) and add it: it accepts instantly. It shares example hard things you can react to and comment on, and they're refreshed every week.</p>
+      <p>Like any friend, it can only see what you share while you're connected, and you can remove it from your friends list at any time.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Who can see what I share?</summary>
+    <div class="answer">
+      <ul>
+        <li><strong>Friends only.</strong> Only people you and they have both accepted as friends can see what you share.</li>
+        <li><strong>You choose for every log.</strong> Each log has a <em>Share with friends</em> switch. It's on by default, and the app remembers your last choice. Private logs never leave your own history.</li>
+        <li><strong>30 days.</strong> A shared log stays in your friends' feed for 30 days after you post it, then disappears from it. Reactions and comments on it are deleted automatically after those 30 days. Your own history keeps the log until you delete it.</li>
+        <li><strong>Your streak.</strong> Friends can see your current streak, how many hard things you've logged and when you last logged. These totals include private logs but never show what a private log says.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details>
+    <summary>Who can see my comments?</summary>
+    <div class="answer">
+      <p>Comments from friends are private. When you comment on a friend's hard thing, only you and the person who posted it can see your comments and their replies to you. Other friends who comment have their own separate threads, so commenters never see each other's comments.</p>
+      <p>The person who posted can also write a comment to everyone who can see the post.</p>
+    </div>
+  </details>
+
+  <h2>Safety and your account</h2>
+
+  <details>
+    <summary>How do I report or block someone?</summary>
+    <div class="answer">
+      <ul>
+        <li>On any post, tap <strong>•••</strong> and choose <strong>Report post</strong> or <strong>Block</strong>.</li>
+        <li>Press and hold a comment to <strong>Report</strong> it.</li>
+        <li>On a friend's profile, the <strong>•••</strong> menu lets you <strong>Remove friend</strong>, <strong>Block</strong> or <strong>Report</strong>.</li>
+        <li>On a friend request, or when you look someone up by their handle, you can <strong>Block</strong> or <strong>Report</strong> them without accepting or adding them.</li>
+      </ul>
+      <p>Blocking removes the friendship or friend request straight away, along with both people's reactions and comments on each other's posts (unblocking doesn't bring them back). The person can't find you by your handle or send you friend requests, and they aren't told. Unblock any time in <span class="path">Me → Blocked people</span>.</p>
+      <p>If you decline a friend request, you won't get another one from the same person for a while. To stop them for good, block them.</p>
+      <p>We have zero tolerance for objectionable content and abusive users. We review every report and act within 24 hours, removing content that breaks the rules and banning the people who post it.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Why does it say “Please keep it friendly”?</summary>
+    <div class="answer">
+      <p>To keep One Hard Thing friendly, names, handles, comments, the notes on hard things you share and the names of hard things you add are checked for offensive words before they're saved. If something gets caught, reword it and try again. If you think we got it wrong, email us.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>I have a new iPhone. How do I get my history back?</summary>
+    <div class="answer">
+      <p>Install One Hard Thing and sign in with the same Apple ID. Your history, your list of hard things and your friends are stored with your account, so they all come back. Set your daily reminder again in <span class="path">Me → Daily reminder</span>, because reminders live on each iPhone.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>Do you see my email address?</summary>
+    <div class="answer">
+      <p>No. You sign in with Apple, and we only ask Apple for your name, so we never receive your email address.</p>
+      <p>Your name is optional, too. Leave it blank and friends see your @handle instead. You can add or change it any time in <span class="path">Me → Edit profile</span>.</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>How do I delete my account?</summary>
+    <div class="answer">
+      <p>Go to <span class="path">Me → Delete account</span> and confirm twice. We immediately and permanently delete your profile, handle, hard things, logs and photos, your friends and the people you blocked, notifications, and the reactions and comments you made. We also revoke the app's Sign in with Apple access, and every device signed in to your account is signed out. This can't be undone.</p>
+      <p>A few records stay, as our <a href="privacy.html#keep">Privacy Policy</a> explains: reports are kept as a moderation record, and if someone blocked you, their block stays in place.</p>
+    </div>
+  </details>
+
+  <div class="note">
+    <p>Your privacy matters. Read exactly what we store and who can see it in our <a href="privacy.html">Privacy Policy</a>, and the community rules in our <a href="terms.html">Terms of Use</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="links">
+    <a href="./">Support</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="mailto:peter.yandongming@gmail.com">peter.yandongming@gmail.com</a>
+  </div>
+  <div>© 2026 Dongming Yan. One Hard Thing is made in Singapore.</div>
+</footer>
+</body>
+</html>
